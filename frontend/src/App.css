@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f7fb, #eef2f7);
+  color: #333;
+}
+
+.container {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+  letter-spacing: 0.5px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:not(.danger) {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+button:not(.danger):hover {
+  background: #1e4fd6;
+  transform: translateY(-1px);
+}
+
+.danger {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.danger:hover {
+  background: #b91c1c;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  color: #111827;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+p {
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px;
+  }
+}
